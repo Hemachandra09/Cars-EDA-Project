@@ -1,0 +1,43 @@
+01_price_distribution.png
+Car Price Distribution
+Prices are right-skewed (skewness 5.57). The median is 4.00 lakh and the mean is 5.17 lakh, so a smaller number of expensive cars pulls the average up. 93% of cars are priced below 10 lakh.
+
+02_top_brands.png
+Top Car Brands
+Maruti is the most common brand with 2,165 listings (31.3%). The top two brands (Maruti and Hyundai) make up 49.6% of the data and the top three 60.0%.
+
+03_fuel_distribution.png
+Fuel Type Distribution
+Diesel (54.2%) and Petrol (44.4%) together make up 98.6% of the cars. The other fuel types (CNG, LPG) total only 94 cars, so conclusions about them would be unreliable.
+
+04_price_boxplot.png
+Car Price Box Plot
+The middle 50% of cars cost between 2.50 and 6.34 lakh (median 4.00). 327 cars (4.7%) lie above the IQR upper limit of 12.11 lakh and appear as outlier dots; the dearest is 100.0 lakh.
+
+05_price_vs_km.png
+Price vs Kilometres Driven
+Pearson r = -0.20 and Spearman rho = -0.29: a weak negative link between kilometres driven and price. Cars with more kilometres tend to be cheaper, but the points are widely spread, so kilometres alone do not decide the price.
+
+06_year_vs_price.png
+Manufacturing Year vs Price
+Newer cars generally sell for more. The median price goes from 0.57 lakh (1997) to 6.00 lakh (2020). The year-price correlation is r = 0.43 (moderate positive).
+
+07_avg_price_by_brand.png
+Average Price by Brand
+BMW has the highest average price (27.7 lakh) and Chevrolet the lowest (2.7 lakh) among the 18 brands with at least 20 listings. Averages also depend on which models and years each brand has in the data.
+
+08_correlation_heatmap.png
+Correlation Heatmap
+The strongest relationship is between price and max_power_bhp (r = 0.69, strong positive). The variables most closely related to price are max_power_bhp (r = 0.69), is_automatic (r = 0.46). Correlation shows association only, not cause and effect.
+
+09_price_by_transmission.png
+Price by Transmission
+Manual: median 3.85 lakh (6,340 cars), Automatic: median 8.50 lakh (584 cars). Automatic cars have a median price 2.2 times that of Manual cars.
+
+10_power_vs_price.png
+Engine Power vs Price
+Spearman rho = 0.63 (strong positive). The most powerful quarter of cars (at least 100 bhp) has a median price of 7.00 lakh, against 2.35 lakh for the least powerful quarter (up to 67 bhp).
+
+11_mileage_by_fuel.png
+Fuel Efficiency by Fuel Type
+Petrol: median 18.9 kmpl (2,962 cars), Diesel: median 20.0 kmpl (3,652 cars). Not shown (fewer than 30 cars with a kmpl value): LPG, CNG. CNG and LPG cars often report km/kg, a different unit.

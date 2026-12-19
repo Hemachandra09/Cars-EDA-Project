@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments (recreate with: python -m venv venv)
+venv/
+.venv/
+env/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset: the licence of the CarDekho data was not checked.
+# Remove the next line only if you are sure you may share the CSV file.
+data/cars.csv
